@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-28T10:00:46.749Z",
+  "fetchedAt": "2026-11-28T18:44:18.309Z",
   "accounts": [
     {
       "docId": "dj-foehammer",
@@ -90,6 +90,31 @@
       "tagLine": "NA1",
       "matches": [
         {
+          "matchId": "NA1_5688151199",
+          "queueId": 400,
+          "mode": "Normal Draft",
+          "championName": "Darius",
+          "role": "Top",
+          "win": true,
+          "kills": 7,
+          "deaths": 3,
+          "assists": 1,
+          "kda": 2.67,
+          "csPerMin": 8.5,
+          "killParticipation": 33,
+          "damagePerMin": 842,
+          "visionScore": 7,
+          "durationSeconds": 922,
+          "playedAt": "2026-11-28T18:18:13.098Z",
+          "rating": 10,
+          "grade": "S",
+          "remake": false,
+          "reason": "Won with an even KDA (7/3/1) and middling kill involvement (33% of team kills). Elite damage output carried the grade.",
+          "tips": [
+            "Strong all-around performance — keep playing like this."
+          ]
+        },
+        {
           "matchId": "NA1_5687892362",
           "queueId": 710,
           "mode": "Queue 710",
@@ -136,31 +161,6 @@
           "remake": true,
           "reason": "Game ended in the first few minutes (remake or early disconnect) — not enough played to grade.",
           "tips": []
-        },
-        {
-          "matchId": "NA1_5687849486",
-          "queueId": 710,
-          "mode": "Queue 710",
-          "championName": "Malphite",
-          "role": "Top",
-          "win": true,
-          "kills": 7,
-          "deaths": 4,
-          "assists": 9,
-          "kda": 4,
-          "csPerMin": 6.4,
-          "killParticipation": 43,
-          "damagePerMin": 1040,
-          "visionScore": 25,
-          "durationSeconds": 1558,
-          "playedAt": "2026-11-28T04:19:33.634Z",
-          "rating": 10,
-          "grade": "S",
-          "remake": false,
-          "reason": "Won with a solid KDA (7/4/9) and middling kill involvement (43% of team kills). Elite damage output carried the grade.",
-          "tips": [
-            "Strong all-around performance — keep playing like this."
-          ]
         }
       ]
     },
