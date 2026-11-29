@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-22T16:34:52.310Z",
+  "fetchedAt": "2026-11-29T17:07:27.956Z",
   "seasonStart": "2026-01-01T00:00:00.000Z",
   "accounts": [
     {
@@ -36,22 +36,22 @@
       "matchesAnalyzed": 50,
       "topChampions": [
         {
-          "championName": "Gnar",
-          "games": 12,
-          "wins": 7,
-          "winRate": 58
-        },
-        {
           "championName": "Rumble",
-          "games": 10,
-          "wins": 7,
-          "winRate": 70
+          "games": 14,
+          "wins": 9,
+          "winRate": 64
         },
         {
           "championName": "Ambessa",
-          "games": 6,
-          "wins": 4,
-          "winRate": 67
+          "games": 8,
+          "wins": 5,
+          "winRate": 63
+        },
+        {
+          "championName": "Gnar",
+          "games": 8,
+          "wins": 5,
+          "winRate": 63
         }
       ],
       "mainRole": "Top"
