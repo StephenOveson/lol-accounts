@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-29T17:33:39.108Z",
+  "fetchedAt": "2026-11-29T23:52:24.349Z",
   "accounts": [
     {
       "docId": "dj-foehammer",
@@ -90,6 +90,31 @@
       "tagLine": "NA1",
       "matches": [
         {
+          "matchId": "NA1_5688930623",
+          "queueId": 400,
+          "mode": "Normal Draft",
+          "championName": "TahmKench",
+          "role": "Top",
+          "win": false,
+          "kills": 7,
+          "deaths": 7,
+          "assists": 6,
+          "kda": 1.86,
+          "csPerMin": 6.2,
+          "killParticipation": 45,
+          "damagePerMin": 954,
+          "visionScore": 14,
+          "durationSeconds": 1663,
+          "playedAt": "2026-11-29T23:42:53.591Z",
+          "rating": 6.4,
+          "grade": "B",
+          "remake": false,
+          "reason": "Lost with an even KDA (7/7/6) and middling kill involvement (45% of team kills). Elite damage output carried the grade.",
+          "tips": [
+            "Strong all-around performance — keep playing like this."
+          ]
+        },
+        {
           "matchId": "NA1_5688524097",
           "queueId": 400,
           "mode": "Normal Draft",
@@ -135,31 +160,6 @@
           "grade": "S",
           "remake": false,
           "reason": "Won with an excellent KDA (17/2/10) and solid kill involvement (53% of team kills). An excellent KDA carried the grade.",
-          "tips": [
-            "Strong all-around performance — keep playing like this."
-          ]
-        },
-        {
-          "matchId": "NA1_5688460358",
-          "queueId": 400,
-          "mode": "Normal Draft",
-          "championName": "TahmKench",
-          "role": "Top",
-          "win": true,
-          "kills": 10,
-          "deaths": 1,
-          "assists": 18,
-          "kda": 28,
-          "csPerMin": 4,
-          "killParticipation": 70,
-          "damagePerMin": 1093,
-          "visionScore": 18,
-          "durationSeconds": 1793,
-          "playedAt": "2026-11-29T04:01:33.863Z",
-          "rating": 10,
-          "grade": "S",
-          "remake": false,
-          "reason": "Won with an excellent KDA (10/1/18) and constant kill involvement (70% of team kills). An excellent KDA carried the grade.",
           "tips": [
             "Strong all-around performance — keep playing like this."
           ]
