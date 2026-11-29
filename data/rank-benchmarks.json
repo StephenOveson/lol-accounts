@@ -1,39 +1,39 @@
 {
-  "fetchedAt": "2026-11-22T18:56:38.903Z",
+  "fetchedAt": "2026-11-29T19:49:40.180Z",
   "queue": "RANKED_SOLO_5x5",
   "platform": "na1",
   "ranks": {
     "EMERALD": {
       "key": "EMERALD",
       "sampleSize": 10,
-      "playersWithData": 3,
-      "matchesAnalyzed": 6,
+      "playersWithData": 6,
+      "matchesAnalyzed": 15,
       "metrics": {
-        "kda": 3.15,
-        "killParticipation": 51.84,
-        "damagePerMin": 1166.92,
-        "csPerMin": 7.75,
-        "visionPerMin": 0.76
+        "kda": 3.83,
+        "killParticipation": 44.11,
+        "damagePerMin": 852.38,
+        "csPerMin": 7.21,
+        "visionPerMin": 0.9
       },
       "roles": {
         "Top": {
-          "matchesAnalyzed": 3,
+          "matchesAnalyzed": 6,
           "metrics": {
-            "kda": 2.78,
-            "killParticipation": 38.71,
-            "damagePerMin": 914.87,
-            "csPerMin": 7.02,
-            "visionPerMin": 0.74
+            "kda": 4.77,
+            "killParticipation": 39.7,
+            "damagePerMin": 774.89,
+            "csPerMin": 6.74,
+            "visionPerMin": 0.94
           }
         },
         "Bottom": {
-          "matchesAnalyzed": 3,
+          "matchesAnalyzed": 9,
           "metrics": {
-            "kda": 3.52,
-            "killParticipation": 64.98,
-            "damagePerMin": 1418.97,
-            "csPerMin": 8.49,
-            "visionPerMin": 0.79
+            "kda": 3.21,
+            "killParticipation": 47.05,
+            "damagePerMin": 904.04,
+            "csPerMin": 7.53,
+            "visionPerMin": 0.88
           }
         }
       }
@@ -41,34 +41,34 @@
     "DIAMOND": {
       "key": "DIAMOND",
       "sampleSize": 10,
-      "playersWithData": 2,
-      "matchesAnalyzed": 4,
+      "playersWithData": 7,
+      "matchesAnalyzed": 14,
       "metrics": {
-        "kda": 3.89,
-        "killParticipation": 37.25,
-        "damagePerMin": 817.71,
-        "csPerMin": 7.2,
-        "visionPerMin": 0.5
+        "kda": 1.97,
+        "killParticipation": 49.03,
+        "damagePerMin": 961.59,
+        "csPerMin": 7.44,
+        "visionPerMin": 0.78
       },
       "roles": {
         "Top": {
-          "matchesAnalyzed": 1,
+          "matchesAnalyzed": 8,
           "metrics": {
-            "kda": 2.4,
-            "killParticipation": 28.57,
-            "damagePerMin": 238.23,
-            "csPerMin": 4.62,
-            "visionPerMin": 0.77
+            "kda": 1.7,
+            "killParticipation": 43.35,
+            "damagePerMin": 937.01,
+            "csPerMin": 7,
+            "visionPerMin": 0.82
           }
         },
         "Bottom": {
-          "matchesAnalyzed": 3,
+          "matchesAnalyzed": 6,
           "metrics": {
-            "kda": 4.38,
-            "killParticipation": 40.15,
-            "damagePerMin": 1010.87,
-            "csPerMin": 8.06,
-            "visionPerMin": 0.4
+            "kda": 2.34,
+            "killParticipation": 56.6,
+            "damagePerMin": 994.36,
+            "csPerMin": 8.01,
+            "visionPerMin": 0.74
           }
         }
       }
@@ -76,34 +76,34 @@
     "MASTER": {
       "key": "MASTER",
       "sampleSize": 10,
-      "playersWithData": 4,
-      "matchesAnalyzed": 7,
+      "playersWithData": 8,
+      "matchesAnalyzed": 18,
       "metrics": {
-        "kda": 3.02,
-        "killParticipation": 44.64,
-        "damagePerMin": 1004.11,
-        "csPerMin": 7.82,
-        "visionPerMin": 0.63
+        "kda": 4.22,
+        "killParticipation": 46.36,
+        "damagePerMin": 853.35,
+        "csPerMin": 8.45,
+        "visionPerMin": 0.68
       },
       "roles": {
         "Top": {
-          "matchesAnalyzed": 5,
+          "matchesAnalyzed": 6,
           "metrics": {
-            "kda": 3.85,
-            "killParticipation": 45.35,
-            "damagePerMin": 1036.03,
-            "csPerMin": 7.97,
-            "visionPerMin": 0.76
+            "kda": 5.42,
+            "killParticipation": 35.7,
+            "damagePerMin": 740.5,
+            "csPerMin": 8.03,
+            "visionPerMin": 0.74
           }
         },
         "Bottom": {
-          "matchesAnalyzed": 2,
+          "matchesAnalyzed": 12,
           "metrics": {
-            "kda": 0.94,
-            "killParticipation": 42.87,
-            "damagePerMin": 924.3,
-            "csPerMin": 7.43,
-            "visionPerMin": 0.32
+            "kda": 3.63,
+            "killParticipation": 51.69,
+            "damagePerMin": 909.77,
+            "csPerMin": 8.66,
+            "visionPerMin": 0.65
           }
         }
       }
