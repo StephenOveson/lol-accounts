@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-29T23:52:24.349Z",
+  "fetchedAt": "2026-11-30T07:25:31.051Z",
   "accounts": [
     {
       "docId": "dj-foehammer",
@@ -90,6 +90,57 @@
       "tagLine": "NA1",
       "matches": [
         {
+          "matchId": "NA1_5688973434",
+          "queueId": 400,
+          "mode": "Normal Draft",
+          "championName": "Illaoi",
+          "role": "Top",
+          "win": true,
+          "kills": 3,
+          "deaths": 8,
+          "assists": 2,
+          "kda": 0.63,
+          "csPerMin": 8.2,
+          "killParticipation": 21,
+          "damagePerMin": 902,
+          "visionScore": 27,
+          "durationSeconds": 2215,
+          "playedAt": "2026-11-30T00:58:24.666Z",
+          "rating": 10,
+          "grade": "S",
+          "remake": false,
+          "reason": "Won with a rough KDA (3/8/2) and little kill involvement (21% of team kills). The standout was elite damage output, though a rough KDA held the grade back.",
+          "tips": [
+            "Look for safer trades and disengage from fights you're likely to lose before they happen, rather than after.",
+            "Group with teammates for fights and objectives instead of playing them out solo."
+          ]
+        },
+        {
+          "matchId": "NA1_5688957525",
+          "queueId": 400,
+          "mode": "Normal Draft",
+          "championName": "Gangplank",
+          "role": "Top",
+          "win": false,
+          "kills": 2,
+          "deaths": 6,
+          "assists": 2,
+          "kda": 0.67,
+          "csPerMin": 8,
+          "killParticipation": 44,
+          "damagePerMin": 645,
+          "visionScore": 16,
+          "durationSeconds": 1315,
+          "playedAt": "2026-11-30T00:12:38.165Z",
+          "rating": 5.5,
+          "grade": "B",
+          "remake": false,
+          "reason": "Lost with a rough KDA (2/6/2) and middling kill involvement (44% of team kills). The standout was excellent farm, though a rough KDA held the grade back.",
+          "tips": [
+            "Look for safer trades and disengage from fights you're likely to lose before they happen, rather than after."
+          ]
+        },
+        {
           "matchId": "NA1_5688930623",
           "queueId": 400,
           "mode": "Normal Draft",
@@ -110,56 +161,6 @@
           "grade": "B",
           "remake": false,
           "reason": "Lost with an even KDA (7/7/6) and middling kill involvement (45% of team kills). Elite damage output carried the grade.",
-          "tips": [
-            "Strong all-around performance — keep playing like this."
-          ]
-        },
-        {
-          "matchId": "NA1_5688524097",
-          "queueId": 400,
-          "mode": "Normal Draft",
-          "championName": "Gnar",
-          "role": "Top",
-          "win": true,
-          "kills": 4,
-          "deaths": 1,
-          "assists": 1,
-          "kda": 5,
-          "csPerMin": 8.5,
-          "killParticipation": 28,
-          "damagePerMin": 668,
-          "visionScore": 8,
-          "durationSeconds": 915,
-          "playedAt": "2026-11-29T05:01:58.647Z",
-          "rating": 10,
-          "grade": "S",
-          "remake": false,
-          "reason": "Won with an excellent KDA (4/1/1) and middling kill involvement (28% of team kills). An excellent KDA carried the grade.",
-          "tips": [
-            "Strong all-around performance — keep playing like this."
-          ]
-        },
-        {
-          "matchId": "NA1_5688488486",
-          "queueId": 400,
-          "mode": "Normal Draft",
-          "championName": "Malphite",
-          "role": "Top",
-          "win": true,
-          "kills": 17,
-          "deaths": 2,
-          "assists": 10,
-          "kda": 13.5,
-          "csPerMin": 6.8,
-          "killParticipation": 53,
-          "damagePerMin": 1312,
-          "visionScore": 32,
-          "durationSeconds": 2033,
-          "playedAt": "2026-11-29T04:40:52.759Z",
-          "rating": 10,
-          "grade": "S",
-          "remake": false,
-          "reason": "Won with an excellent KDA (17/2/10) and solid kill involvement (53% of team kills). An excellent KDA carried the grade.",
           "tips": [
             "Strong all-around performance — keep playing like this."
           ]
