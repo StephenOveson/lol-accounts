@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-06T21:42:19.751Z",
+  "fetchedAt": "2026-12-07T03:10:34.523Z",
   "accounts": [
     {
       "docId": "dj-foehammer",
@@ -90,6 +90,31 @@
       "tagLine": "NA1",
       "matches": [
         {
+          "matchId": "NA1_5693566365",
+          "queueId": 400,
+          "mode": "Normal Draft",
+          "championName": "Zaahen",
+          "role": "Top",
+          "win": false,
+          "kills": 5,
+          "deaths": 12,
+          "assists": 6,
+          "kda": 0.92,
+          "csPerMin": 5.8,
+          "killParticipation": 31,
+          "damagePerMin": 771,
+          "visionScore": 20,
+          "durationSeconds": 2131,
+          "playedAt": "2026-12-07T00:50:17.123Z",
+          "rating": 5.1,
+          "grade": "C",
+          "remake": false,
+          "reason": "Lost with a rough KDA (5/12/6) and middling kill involvement (31% of team kills). A rough KDA held the grade back.",
+          "tips": [
+            "Look for safer trades and disengage from fights you're likely to lose before they happen, rather than after."
+          ]
+        },
+        {
           "matchId": "NA1_5693419920",
           "queueId": 420,
           "mode": "Ranked Solo/Duo",
@@ -137,31 +162,6 @@
           "reason": "Lost with a rough KDA (3/8/2) and middling kill involvement (29% of team kills). A rough KDA held the grade back.",
           "tips": [
             "Look for safer trades and disengage from fights you're likely to lose before they happen, rather than after."
-          ]
-        },
-        {
-          "matchId": "NA1_5693101202",
-          "queueId": 400,
-          "mode": "Normal Draft",
-          "championName": "Jayce",
-          "role": "Top",
-          "win": false,
-          "kills": 6,
-          "deaths": 7,
-          "assists": 6,
-          "kda": 1.71,
-          "csPerMin": 8.2,
-          "killParticipation": 43,
-          "damagePerMin": 1277,
-          "visionScore": 21,
-          "durationSeconds": 1956,
-          "playedAt": "2026-12-06T06:55:51.692Z",
-          "rating": 6.8,
-          "grade": "B",
-          "remake": false,
-          "reason": "Lost with an even KDA (6/7/6) and middling kill involvement (43% of team kills). Elite damage output carried the grade.",
-          "tips": [
-            "Strong all-around performance — keep playing like this."
           ]
         }
       ]
