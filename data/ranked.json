@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-09T21:58:15.122Z",
+  "fetchedAt": "2026-12-10T10:13:27.955Z",
   "accounts": [
     {
       "docId": "dj-foehammer",
@@ -7,7 +7,7 @@
       "tagLine": "NA1",
       "tier": "EMERALD",
       "division": "III",
-      "leaguePoints": 31,
+      "leaguePoints": 51,
       "winRate": 50,
       "ranks": [
         {
@@ -15,7 +15,7 @@
           "label": "Solo/Duo",
           "tier": "EMERALD",
           "division": "III",
-          "leaguePoints": 31,
+          "leaguePoints": 51,
           "winRate": 50
         }
       ]
@@ -30,14 +30,6 @@
       "winRate": 57,
       "ranks": [
         {
-          "queueType": "RANKED_SOLO_5x5",
-          "label": "Solo/Duo",
-          "tier": "MASTER",
-          "division": "I",
-          "leaguePoints": 622,
-          "winRate": 57
-        },
-        {
           "queueType": "RANKED_PREMADE_5x5",
           "label": "RANKED_PREMADE_5x5",
           "tier": "MASTER",
@@ -46,12 +38,12 @@
           "winRate": 57
         },
         {
-          "queueType": "JADE_RANKED_SOLO_5x5",
-          "label": "JADE_RANKED_SOLO_5x5",
-          "tier": "SALT",
-          "division": "III",
-          "leaguePoints": 1,
-          "winRate": 33
+          "queueType": "RANKED_SOLO_5x5",
+          "label": "Solo/Duo",
+          "tier": "MASTER",
+          "division": "I",
+          "leaguePoints": 622,
+          "winRate": 57
         },
         {
           "queueType": "RANKED_FLEX_SR",
@@ -60,6 +52,14 @@
           "division": "II",
           "leaguePoints": 26,
           "winRate": 53
+        },
+        {
+          "queueType": "JADE_RANKED_SOLO_5x5",
+          "label": "JADE_RANKED_SOLO_5x5",
+          "tier": "SALT",
+          "division": "III",
+          "leaguePoints": 1,
+          "winRate": 33
         }
       ]
     },
