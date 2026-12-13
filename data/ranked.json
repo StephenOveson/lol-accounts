@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-13T03:46:29.143Z",
+  "fetchedAt": "2026-12-13T18:45:34.062Z",
   "accounts": [
     {
       "docId": "dj-foehammer",
@@ -30,14 +30,6 @@
       "winRate": 56,
       "ranks": [
         {
-          "queueType": "RANKED_PREMADE_5x5",
-          "label": "RANKED_PREMADE_5x5",
-          "tier": "GRANDMASTER",
-          "division": "I",
-          "leaguePoints": 504,
-          "winRate": 59
-        },
-        {
           "queueType": "RANKED_SOLO_5x5",
           "label": "Solo/Duo",
           "tier": "MASTER",
@@ -60,6 +52,14 @@
           "division": "II",
           "leaguePoints": 50,
           "winRate": 54
+        },
+        {
+          "queueType": "RANKED_PREMADE_5x5",
+          "label": "RANKED_PREMADE_5x5",
+          "tier": "GRANDMASTER",
+          "division": "I",
+          "leaguePoints": 504,
+          "winRate": 59
         }
       ]
     },
