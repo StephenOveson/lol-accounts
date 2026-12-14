@@ -1,12 +1,12 @@
 {
-  "fetchedAt": "2026-12-06T17:25:04.255Z",
+  "fetchedAt": "2026-12-14T00:02:21.689Z",
   "seasonStart": "2026-01-01T00:00:00.000Z",
   "accounts": [
     {
       "docId": "dj-foehammer",
       "gameName": "DJ Foehammer",
       "tagLine": "NA1",
-      "matchesAnalyzed": 24,
+      "matchesAnalyzed": 26,
       "topChampions": [
         {
           "championName": "Ezreal",
@@ -43,15 +43,15 @@
         },
         {
           "championName": "Gnar",
-          "games": 9,
+          "games": 7,
           "wins": 6,
-          "winRate": 67
+          "winRate": 86
         },
         {
           "championName": "Ambessa",
-          "games": 9,
-          "wins": 5,
-          "winRate": 56
+          "games": 7,
+          "wins": 4,
+          "winRate": 57
         }
       ],
       "mainRole": "Top"
