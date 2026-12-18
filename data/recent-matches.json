@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T11:02:14.946Z",
+  "fetchedAt": "2026-12-18T17:34:23.587Z",
   "accounts": [
     {
       "docId": "dj-foehammer",
@@ -90,6 +90,57 @@
       "tagLine": "NA1",
       "matches": [
         {
+          "matchId": "NA1_5701039042",
+          "queueId": 400,
+          "mode": "Normal Draft",
+          "championName": "Ezreal",
+          "role": "Bottom",
+          "win": true,
+          "kills": 6,
+          "deaths": 5,
+          "assists": 13,
+          "kda": 3.8,
+          "csPerMin": 7.8,
+          "killParticipation": 56,
+          "damagePerMin": 961,
+          "visionScore": 12,
+          "durationSeconds": 1498,
+          "playedAt": "2026-12-18T14:18:35.559Z",
+          "rating": 10,
+          "grade": "S",
+          "remake": false,
+          "reason": "Won with a solid KDA (6/5/13) and solid kill involvement (56% of team kills). Elite damage output carried the grade.",
+          "tips": [
+            "Strong all-around performance — keep playing like this."
+          ]
+        },
+        {
+          "matchId": "NA1_5701033341",
+          "queueId": 400,
+          "mode": "Normal Draft",
+          "championName": "Jayce",
+          "role": "Top",
+          "win": false,
+          "kills": 1,
+          "deaths": 1,
+          "assists": 0,
+          "kda": 1,
+          "csPerMin": 8.6,
+          "killParticipation": 20,
+          "damagePerMin": 453,
+          "visionScore": 4,
+          "durationSeconds": 441,
+          "playedAt": "2026-12-18T13:49:56.808Z",
+          "rating": 4.6,
+          "grade": "C",
+          "remake": false,
+          "reason": "Lost with a rough KDA (1/1/0) and little kill involvement (20% of team kills). The standout was excellent farm, though a rough KDA held the grade back.",
+          "tips": [
+            "Look for safer trades and disengage from fights you're likely to lose before they happen, rather than after.",
+            "Group with teammates for fights and objectives instead of playing them out solo."
+          ]
+        },
+        {
           "matchId": "NA1_5700807134",
           "queueId": 420,
           "mode": "Ranked Solo/Duo",
@@ -112,57 +163,6 @@
           "reason": "Won with an even KDA (9/10/10) and middling kill involvement (41% of team kills).",
           "tips": [
             "Strong all-around performance — keep playing like this."
-          ]
-        },
-        {
-          "matchId": "NA1_5700642825",
-          "queueId": 420,
-          "mode": "Ranked Solo/Duo",
-          "championName": "Gangplank",
-          "role": "Top",
-          "win": false,
-          "kills": 4,
-          "deaths": 8,
-          "assists": 7,
-          "kda": 1.38,
-          "csPerMin": 7.6,
-          "killParticipation": 41,
-          "damagePerMin": 865,
-          "visionScore": 19,
-          "durationSeconds": 1815,
-          "playedAt": "2026-12-18T00:04:10.405Z",
-          "rating": 6.3,
-          "grade": "B",
-          "remake": false,
-          "reason": "Lost with a rough KDA (4/8/7) and middling kill involvement (41% of team kills). The standout was elite damage output, though a rough KDA held the grade back.",
-          "tips": [
-            "Look for safer trades and disengage from fights you're likely to lose before they happen, rather than after."
-          ]
-        },
-        {
-          "matchId": "NA1_5700626348",
-          "queueId": 420,
-          "mode": "Ranked Solo/Duo",
-          "championName": "Gnar",
-          "role": "Top",
-          "win": false,
-          "kills": 0,
-          "deaths": 4,
-          "assists": 1,
-          "kda": 0.25,
-          "csPerMin": 6.4,
-          "killParticipation": 14,
-          "damagePerMin": 498,
-          "visionScore": 21,
-          "durationSeconds": 1332,
-          "playedAt": "2026-12-17T23:29:26.735Z",
-          "rating": 3.9,
-          "grade": "D",
-          "remake": false,
-          "reason": "Lost with a rough KDA (0/4/1) and little kill involvement (14% of team kills). A rough KDA held the grade back.",
-          "tips": [
-            "Look for safer trades and disengage from fights you're likely to lose before they happen, rather than after.",
-            "Group with teammates for fights and objectives instead of playing them out solo."
           ]
         }
       ]
