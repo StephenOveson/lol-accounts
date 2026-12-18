@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T06:07:54.686Z",
+  "fetchedAt": "2026-12-18T13:34:31.526Z",
   "accounts": [
     {
       "docId": "dj-foehammer",
@@ -88,16 +88,16 @@
       "gameName": "spiritb4ker",
       "tagLine": "NA1",
       "tier": "DIAMOND",
-      "division": "III",
-      "leaguePoints": 1,
+      "division": "IV",
+      "leaguePoints": 75,
       "winRate": 50,
       "ranks": [
         {
           "queueType": "RANKED_SOLO_5x5",
           "label": "Solo/Duo",
           "tier": "DIAMOND",
-          "division": "III",
-          "leaguePoints": 1,
+          "division": "IV",
+          "leaguePoints": 75,
           "winRate": 50
         }
       ]
