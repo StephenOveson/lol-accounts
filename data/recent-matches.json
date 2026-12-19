@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-19T18:14:01.029Z",
+  "fetchedAt": "2026-12-19T21:57:48.334Z",
   "accounts": [
     {
       "docId": "dj-foehammer",
@@ -90,6 +90,31 @@
       "tagLine": "NA1",
       "matches": [
         {
+          "matchId": "NA1_5701797445",
+          "queueId": 400,
+          "mode": "Normal Draft",
+          "championName": "TahmKench",
+          "role": "Top",
+          "win": true,
+          "kills": 3,
+          "deaths": 5,
+          "assists": 10,
+          "kda": 2.6,
+          "csPerMin": 5.5,
+          "killParticipation": 37,
+          "damagePerMin": 1004,
+          "visionScore": 16,
+          "durationSeconds": 1704,
+          "playedAt": "2026-12-19T21:56:19.057Z",
+          "rating": 10,
+          "grade": "S",
+          "remake": false,
+          "reason": "Won with an even KDA (3/5/10) and middling kill involvement (37% of team kills). Elite damage output carried the grade.",
+          "tips": [
+            "Strong all-around performance — keep playing like this."
+          ]
+        },
+        {
           "matchId": "NA1_5701194195",
           "queueId": 400,
           "mode": "Normal Draft",
@@ -137,32 +162,6 @@
           "reason": "Won with a solid KDA (6/5/13) and solid kill involvement (56% of team kills). Elite damage output carried the grade.",
           "tips": [
             "Strong all-around performance — keep playing like this."
-          ]
-        },
-        {
-          "matchId": "NA1_5701033341",
-          "queueId": 400,
-          "mode": "Normal Draft",
-          "championName": "Jayce",
-          "role": "Top",
-          "win": false,
-          "kills": 1,
-          "deaths": 1,
-          "assists": 0,
-          "kda": 1,
-          "csPerMin": 8.6,
-          "killParticipation": 20,
-          "damagePerMin": 453,
-          "visionScore": 4,
-          "durationSeconds": 441,
-          "playedAt": "2026-12-18T13:49:56.808Z",
-          "rating": 4.6,
-          "grade": "C",
-          "remake": false,
-          "reason": "Lost with a rough KDA (1/1/0) and little kill involvement (20% of team kills). The standout was excellent farm, though a rough KDA held the grade back.",
-          "tips": [
-            "Look for safer trades and disengage from fights you're likely to lose before they happen, rather than after.",
-            "Group with teammates for fights and objectives instead of playing them out solo."
           ]
         }
       ]
