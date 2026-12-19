@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T21:45:44.659Z",
+  "fetchedAt": "2026-12-19T01:06:01.684Z",
   "accounts": [
     {
       "docId": "dj-foehammer",
@@ -90,6 +90,31 @@
       "tagLine": "NA1",
       "matches": [
         {
+          "matchId": "NA1_5701194195",
+          "queueId": 400,
+          "mode": "Normal Draft",
+          "championName": "Jayce",
+          "role": "Jungle",
+          "win": false,
+          "kills": 5,
+          "deaths": 8,
+          "assists": 7,
+          "kda": 1.5,
+          "csPerMin": 6.5,
+          "killParticipation": 38,
+          "damagePerMin": 738,
+          "visionScore": 44,
+          "durationSeconds": 1965,
+          "playedAt": "2026-12-18T22:43:38.861Z",
+          "rating": 6.1,
+          "grade": "B",
+          "remake": false,
+          "reason": "Lost with an even KDA (5/8/7) and middling kill involvement (38% of team kills).",
+          "tips": [
+            "Strong all-around performance — keep playing like this."
+          ]
+        },
+        {
           "matchId": "NA1_5701039042",
           "queueId": 400,
           "mode": "Normal Draft",
@@ -138,31 +163,6 @@
           "tips": [
             "Look for safer trades and disengage from fights you're likely to lose before they happen, rather than after.",
             "Group with teammates for fights and objectives instead of playing them out solo."
-          ]
-        },
-        {
-          "matchId": "NA1_5700807134",
-          "queueId": 420,
-          "mode": "Ranked Solo/Duo",
-          "championName": "Rumble",
-          "role": "Top",
-          "win": true,
-          "kills": 9,
-          "deaths": 10,
-          "assists": 10,
-          "kda": 1.9,
-          "csPerMin": 6.2,
-          "killParticipation": 41,
-          "damagePerMin": 760,
-          "visionScore": 21,
-          "durationSeconds": 2175,
-          "playedAt": "2026-12-18T04:15:54.780Z",
-          "rating": 10,
-          "grade": "S",
-          "remake": false,
-          "reason": "Won with an even KDA (9/10/10) and middling kill involvement (41% of team kills).",
-          "tips": [
-            "Strong all-around performance — keep playing like this."
           ]
         }
       ]
