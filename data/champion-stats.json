@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-14T00:02:21.689Z",
+  "fetchedAt": "2026-12-20T14:47:18.580Z",
   "seasonStart": "2026-01-01T00:00:00.000Z",
   "accounts": [
     {
@@ -37,9 +37,9 @@
       "topChampions": [
         {
           "championName": "Rumble",
-          "games": 12,
-          "wins": 8,
-          "winRate": 67
+          "games": 9,
+          "wins": 5,
+          "winRate": 56
         },
         {
           "championName": "Gnar",
@@ -119,9 +119,9 @@
         },
         {
           "championName": "Gnar",
-          "games": 5,
+          "games": 6,
           "wins": 2,
-          "winRate": 40
+          "winRate": 33
         }
       ],
       "mainRole": "Top"
