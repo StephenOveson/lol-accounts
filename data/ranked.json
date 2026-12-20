@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T05:50:34.604Z",
+  "fetchedAt": "2026-12-20T11:30:23.354Z",
   "accounts": [
     {
       "docId": "dj-foehammer",
@@ -30,14 +30,6 @@
       "winRate": 56,
       "ranks": [
         {
-          "queueType": "RANKED_SOLO_5x5",
-          "label": "Solo/Duo",
-          "tier": "MASTER",
-          "division": "I",
-          "leaguePoints": 592,
-          "winRate": 56
-        },
-        {
           "queueType": "RANKED_PREMADE_5x5",
           "label": "RANKED_PREMADE_5x5",
           "tier": "GRANDMASTER",
@@ -52,6 +44,14 @@
           "division": "III",
           "leaguePoints": 83,
           "winRate": 50
+        },
+        {
+          "queueType": "RANKED_SOLO_5x5",
+          "label": "Solo/Duo",
+          "tier": "MASTER",
+          "division": "I",
+          "leaguePoints": 592,
+          "winRate": 56
         },
         {
           "queueType": "JADE_RANKED_SOLO_5x5",
@@ -87,17 +87,17 @@
       "docId": "spiritb4ker",
       "gameName": "spiritb4ker",
       "tagLine": "NA1",
-      "tier": "DIAMOND",
-      "division": "IV",
-      "leaguePoints": 25,
+      "tier": "EMERALD",
+      "division": "I",
+      "leaguePoints": 75,
       "winRate": 50,
       "ranks": [
         {
           "queueType": "RANKED_SOLO_5x5",
           "label": "Solo/Duo",
-          "tier": "DIAMOND",
-          "division": "IV",
-          "leaguePoints": 25,
+          "tier": "EMERALD",
+          "division": "I",
+          "leaguePoints": 75,
           "winRate": 50
         }
       ]
