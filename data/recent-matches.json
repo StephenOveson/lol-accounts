@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T18:32:04.918Z",
+  "fetchedAt": "2026-12-24T23:23:55.179Z",
   "accounts": [
     {
       "docId": "dj-foehammer",
@@ -90,6 +90,31 @@
       "tagLine": "NA1",
       "matches": [
         {
+          "matchId": "NA1_5704911788",
+          "queueId": 420,
+          "mode": "Ranked Solo/Duo",
+          "championName": "Zaahen",
+          "role": "Jungle",
+          "win": false,
+          "kills": 7,
+          "deaths": 9,
+          "assists": 11,
+          "kda": 2,
+          "csPerMin": 5.3,
+          "killParticipation": 56,
+          "damagePerMin": 817,
+          "visionScore": 40,
+          "durationSeconds": 2040,
+          "playedAt": "2026-12-24T21:57:05.636Z",
+          "rating": 6.6,
+          "grade": "B",
+          "remake": false,
+          "reason": "Lost with an even KDA (7/9/11) and solid kill involvement (56% of team kills). Elite damage output carried the grade.",
+          "tips": [
+            "Strong all-around performance — keep playing like this."
+          ]
+        },
+        {
           "matchId": "NA1_5703011336",
           "queueId": 420,
           "mode": "Ranked Solo/Duo",
@@ -137,31 +162,6 @@
           "reason": "Lost with an even KDA (5/3/3) and solid kill involvement (53% of team kills). Elite damage output carried the grade.",
           "tips": [
             "Strong all-around performance — keep playing like this."
-          ]
-        },
-        {
-          "matchId": "NA1_5702970704",
-          "queueId": 420,
-          "mode": "Ranked Solo/Duo",
-          "championName": "Ambessa",
-          "role": "Top",
-          "win": false,
-          "kills": 2,
-          "deaths": 6,
-          "assists": 2,
-          "kda": 0.67,
-          "csPerMin": 6.8,
-          "killParticipation": 31,
-          "damagePerMin": 544,
-          "visionScore": 17,
-          "durationSeconds": 1513,
-          "playedAt": "2026-12-21T18:11:21.469Z",
-          "rating": 4.6,
-          "grade": "C",
-          "remake": false,
-          "reason": "Lost with a rough KDA (2/6/2) and middling kill involvement (31% of team kills). A rough KDA held the grade back.",
-          "tips": [
-            "Look for safer trades and disengage from fights you're likely to lose before they happen, rather than after."
           ]
         }
       ]
