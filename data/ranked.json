@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T02:04:53.520Z",
+  "fetchedAt": "2026-12-25T09:48:02.689Z",
   "accounts": [
     {
       "docId": "dj-foehammer",
@@ -26,17 +26,9 @@
       "tagLine": "NA1",
       "tier": "MASTER",
       "division": "I",
-      "leaguePoints": 490,
+      "leaguePoints": 460,
       "winRate": 55,
       "ranks": [
-        {
-          "queueType": "RANKED_SOLO_5x5",
-          "label": "Solo/Duo",
-          "tier": "MASTER",
-          "division": "I",
-          "leaguePoints": 490,
-          "winRate": 55
-        },
         {
           "queueType": "RANKED_FLEX_SR",
           "label": "Flex",
@@ -52,6 +44,14 @@
           "division": "I",
           "leaguePoints": 504,
           "winRate": 59
+        },
+        {
+          "queueType": "RANKED_SOLO_5x5",
+          "label": "Solo/Duo",
+          "tier": "MASTER",
+          "division": "I",
+          "leaguePoints": 460,
+          "winRate": 55
         },
         {
           "queueType": "JADE_RANKED_SOLO_5x5",
