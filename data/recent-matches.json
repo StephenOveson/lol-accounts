@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T17:58:08.487Z",
+  "fetchedAt": "2026-12-26T21:40:00.001Z",
   "accounts": [
     {
       "docId": "dj-foehammer",
@@ -90,6 +90,56 @@
       "tagLine": "NA1",
       "matches": [
         {
+          "matchId": "NA1_5706029552",
+          "queueId": 400,
+          "mode": "Normal Draft",
+          "championName": "Viego",
+          "role": "Jungle",
+          "win": false,
+          "kills": 9,
+          "deaths": 8,
+          "assists": 10,
+          "kda": 2.38,
+          "csPerMin": 6.1,
+          "killParticipation": 51,
+          "damagePerMin": 691,
+          "visionScore": 32,
+          "durationSeconds": 1988,
+          "playedAt": "2026-12-26T21:12:53.982Z",
+          "rating": 6.4,
+          "grade": "B",
+          "remake": false,
+          "reason": "Lost with an even KDA (9/8/10) and solid kill involvement (51% of team kills).",
+          "tips": [
+            "Strong all-around performance — keep playing like this."
+          ]
+        },
+        {
+          "matchId": "NA1_5706014606",
+          "queueId": 400,
+          "mode": "Normal Draft",
+          "championName": "Varus",
+          "role": "Bottom",
+          "win": false,
+          "kills": 7,
+          "deaths": 7,
+          "assists": 5,
+          "kda": 1.71,
+          "csPerMin": 8.8,
+          "killParticipation": 50,
+          "damagePerMin": 629,
+          "visionScore": 11,
+          "durationSeconds": 1354,
+          "playedAt": "2026-12-26T20:32:22.853Z",
+          "rating": 6.1,
+          "grade": "B",
+          "remake": false,
+          "reason": "Lost with an even KDA (7/7/5) and solid kill involvement (50% of team kills). Excellent farm carried the grade.",
+          "tips": [
+            "Strong all-around performance — keep playing like this."
+          ]
+        },
+        {
           "matchId": "NA1_5705077180",
           "queueId": 420,
           "mode": "Ranked Solo/Duo",
@@ -112,56 +162,6 @@
           "reason": "Lost with a rough KDA (6/9/2) and middling kill involvement (36% of team kills). A rough KDA held the grade back.",
           "tips": [
             "Look for safer trades and disengage from fights you're likely to lose before they happen, rather than after."
-          ]
-        },
-        {
-          "matchId": "NA1_5704911788",
-          "queueId": 420,
-          "mode": "Ranked Solo/Duo",
-          "championName": "Zaahen",
-          "role": "Jungle",
-          "win": false,
-          "kills": 7,
-          "deaths": 9,
-          "assists": 11,
-          "kda": 2,
-          "csPerMin": 5.3,
-          "killParticipation": 56,
-          "damagePerMin": 817,
-          "visionScore": 40,
-          "durationSeconds": 2040,
-          "playedAt": "2026-12-24T21:57:05.636Z",
-          "rating": 6.6,
-          "grade": "B",
-          "remake": false,
-          "reason": "Lost with an even KDA (7/9/11) and solid kill involvement (56% of team kills). Elite damage output carried the grade.",
-          "tips": [
-            "Strong all-around performance — keep playing like this."
-          ]
-        },
-        {
-          "matchId": "NA1_5703011336",
-          "queueId": 420,
-          "mode": "Ranked Solo/Duo",
-          "championName": "Ornn",
-          "role": "Top",
-          "win": true,
-          "kills": 4,
-          "deaths": 1,
-          "assists": 7,
-          "kda": 11,
-          "csPerMin": 7.8,
-          "killParticipation": 31,
-          "damagePerMin": 665,
-          "visionScore": 17,
-          "durationSeconds": 1139,
-          "playedAt": "2026-12-21T19:45:50.469Z",
-          "rating": 10,
-          "grade": "S",
-          "remake": false,
-          "reason": "Won with an excellent KDA (4/1/7) and middling kill involvement (31% of team kills). An excellent KDA carried the grade.",
-          "tips": [
-            "Strong all-around performance — keep playing like this."
           ]
         }
       ]
