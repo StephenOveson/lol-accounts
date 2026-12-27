@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T17:16:26.900Z",
+  "fetchedAt": "2026-12-27T21:48:55.397Z",
   "accounts": [
     {
       "docId": "dj-foehammer",
@@ -106,17 +106,17 @@
       "docId": "grabpatch",
       "gameName": "grabpatch",
       "tagLine": "NA1",
-      "tier": "DIAMOND",
+      "tier": "MASTER",
       "division": "I",
-      "leaguePoints": 57,
+      "leaguePoints": 0,
       "winRate": 60,
       "ranks": [
         {
           "queueType": "RANKED_SOLO_5x5",
           "label": "Solo/Duo",
-          "tier": "DIAMOND",
+          "tier": "MASTER",
           "division": "I",
-          "leaguePoints": 57,
+          "leaguePoints": 0,
           "winRate": 60
         }
       ]
