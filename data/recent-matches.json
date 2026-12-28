@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T20:32:34.789Z",
+  "fetchedAt": "2026-12-28T00:48:48.932Z",
   "accounts": [
     {
       "docId": "dj-foehammer",
@@ -318,6 +318,57 @@
       "tagLine": "NA1",
       "matches": [
         {
+          "matchId": "NA1_5706669594",
+          "queueId": 420,
+          "mode": "Ranked Solo/Duo",
+          "championName": "Gangplank",
+          "role": "Top",
+          "win": false,
+          "kills": 0,
+          "deaths": 8,
+          "assists": 4,
+          "kda": 0.5,
+          "csPerMin": 7.7,
+          "killParticipation": 21,
+          "damagePerMin": 505,
+          "visionScore": 19,
+          "durationSeconds": 1394,
+          "playedAt": "2026-12-27T21:13:17.765Z",
+          "rating": 4.5,
+          "grade": "C",
+          "remake": false,
+          "reason": "Lost with a rough KDA (0/8/4) and little kill involvement (21% of team kills). A rough KDA held the grade back.",
+          "tips": [
+            "Look for safer trades and disengage from fights you're likely to lose before they happen, rather than after.",
+            "Group with teammates for fights and objectives instead of playing them out solo."
+          ]
+        },
+        {
+          "matchId": "NA1_5706658984",
+          "queueId": 420,
+          "mode": "Ranked Solo/Duo",
+          "championName": "Ambessa",
+          "role": "Top",
+          "win": true,
+          "kills": 8,
+          "deaths": 7,
+          "assists": 2,
+          "kda": 1.43,
+          "csPerMin": 8.2,
+          "killParticipation": 37,
+          "damagePerMin": 2311,
+          "visionScore": 31,
+          "durationSeconds": 1881,
+          "playedAt": "2026-12-27T20:46:21.556Z",
+          "rating": 10,
+          "grade": "S",
+          "remake": false,
+          "reason": "Won with a rough KDA (8/7/2) and middling kill involvement (37% of team kills). The standout was elite damage output, though a rough KDA held the grade back.",
+          "tips": [
+            "Look for safer trades and disengage from fights you're likely to lose before they happen, rather than after."
+          ]
+        },
+        {
           "matchId": "NA1_5706645816",
           "queueId": 420,
           "mode": "Ranked Solo/Duo",
@@ -340,57 +391,6 @@
           "reason": "Lost with an even KDA (4/5/7) and middling kill involvement (42% of team kills).",
           "tips": [
             "Strong all-around performance — keep playing like this."
-          ]
-        },
-        {
-          "matchId": "NA1_5706628868",
-          "queueId": 420,
-          "mode": "Ranked Solo/Duo",
-          "championName": "Rumble",
-          "role": "Top",
-          "win": true,
-          "kills": 4,
-          "deaths": 6,
-          "assists": 2,
-          "kda": 1,
-          "csPerMin": 8.3,
-          "killParticipation": 19,
-          "damagePerMin": 792,
-          "visionScore": 19,
-          "durationSeconds": 1734,
-          "playedAt": "2026-12-27T19:35:22.065Z",
-          "rating": 10,
-          "grade": "S",
-          "remake": false,
-          "reason": "Won with a rough KDA (4/6/2) and little kill involvement (19% of team kills). The standout was excellent farm, though a rough KDA held the grade back.",
-          "tips": [
-            "Look for safer trades and disengage from fights you're likely to lose before they happen, rather than after.",
-            "Group with teammates for fights and objectives instead of playing them out solo."
-          ]
-        },
-        {
-          "matchId": "NA1_5706620142",
-          "queueId": 420,
-          "mode": "Ranked Solo/Duo",
-          "championName": "Gangplank",
-          "role": "Top",
-          "win": true,
-          "kills": 2,
-          "deaths": 0,
-          "assists": 2,
-          "kda": 4,
-          "csPerMin": 10.3,
-          "killParticipation": 18,
-          "damagePerMin": 722,
-          "visionScore": 14,
-          "durationSeconds": 1134,
-          "playedAt": "2026-12-27T19:02:02.759Z",
-          "rating": 10,
-          "grade": "S",
-          "remake": false,
-          "reason": "Won with a solid KDA (2/0/2) and little kill involvement (18% of team kills). The standout was excellent farm, though little kill involvement held the grade back.",
-          "tips": [
-            "Group with teammates for fights and objectives instead of playing them out solo."
           ]
         }
       ]
