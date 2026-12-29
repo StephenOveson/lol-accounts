@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28T18:48:33.869Z",
+  "fetchedAt": "2026-12-29T02:15:48.265Z",
   "accounts": [
     {
       "docId": "dj-foehammer",
@@ -90,6 +90,31 @@
       "tagLine": "NA1",
       "matches": [
         {
+          "matchId": "NA1_5707322314",
+          "queueId": 400,
+          "mode": "Normal Draft",
+          "championName": "Jayce",
+          "role": "Top",
+          "win": false,
+          "kills": 9,
+          "deaths": 6,
+          "assists": 4,
+          "kda": 2.17,
+          "csPerMin": 8.3,
+          "killParticipation": 52,
+          "damagePerMin": 1121,
+          "visionScore": 22,
+          "durationSeconds": 1702,
+          "playedAt": "2026-12-28T21:46:23.704Z",
+          "rating": 7.3,
+          "grade": "A",
+          "remake": false,
+          "reason": "Lost with an even KDA (9/6/4) and solid kill involvement (52% of team kills). Elite damage output carried the grade.",
+          "tips": [
+            "Strong all-around performance — keep playing like this."
+          ]
+        },
+        {
           "matchId": "NA1_5706300952",
           "queueId": 420,
           "mode": "Ranked Solo/Duo",
@@ -137,31 +162,6 @@
           "reason": "Lost with a rough KDA (3/5/0) and middling kill involvement (25% of team kills). The standout was excellent farm, though a rough KDA held the grade back.",
           "tips": [
             "Look for safer trades and disengage from fights you're likely to lose before they happen, rather than after."
-          ]
-        },
-        {
-          "matchId": "NA1_5706248885",
-          "queueId": 420,
-          "mode": "Ranked Solo/Duo",
-          "championName": "Ornn",
-          "role": "Top",
-          "win": false,
-          "kills": 6,
-          "deaths": 4,
-          "assists": 11,
-          "kda": 4.25,
-          "csPerMin": 5.6,
-          "killParticipation": 49,
-          "damagePerMin": 863,
-          "visionScore": 28,
-          "durationSeconds": 1901,
-          "playedAt": "2026-12-27T03:15:51.321Z",
-          "rating": 7.8,
-          "grade": "A",
-          "remake": false,
-          "reason": "Lost with a solid KDA (6/4/11) and solid kill involvement (49% of team kills). Elite damage output carried the grade.",
-          "tips": [
-            "Strong all-around performance — keep playing like this."
           ]
         }
       ]
