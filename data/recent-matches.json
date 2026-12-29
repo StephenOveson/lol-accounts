@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T02:15:48.265Z",
+  "fetchedAt": "2026-12-29T10:39:50.530Z",
   "accounts": [
     {
       "docId": "dj-foehammer",
@@ -90,6 +90,31 @@
       "tagLine": "NA1",
       "matches": [
         {
+          "matchId": "NA1_5707606991",
+          "queueId": 400,
+          "mode": "Normal Draft",
+          "championName": "Nasus",
+          "role": "Top",
+          "win": true,
+          "kills": 11,
+          "deaths": 3,
+          "assists": 5,
+          "kda": 5.33,
+          "csPerMin": 8.9,
+          "killParticipation": 48,
+          "damagePerMin": 1146,
+          "visionScore": 22,
+          "durationSeconds": 1573,
+          "playedAt": "2026-12-29T04:43:49.674Z",
+          "rating": 10,
+          "grade": "S",
+          "remake": false,
+          "reason": "Won with an excellent KDA (11/3/5) and solid kill involvement (48% of team kills). An excellent KDA carried the grade.",
+          "tips": [
+            "Strong all-around performance — keep playing like this."
+          ]
+        },
+        {
           "matchId": "NA1_5707322314",
           "queueId": 400,
           "mode": "Normal Draft",
@@ -137,31 +162,6 @@
           "reason": "Lost with an even KDA (9/7/3) and middling kill involvement (41% of team kills). Elite damage output carried the grade.",
           "tips": [
             "Strong all-around performance — keep playing like this."
-          ]
-        },
-        {
-          "matchId": "NA1_5706273145",
-          "queueId": 420,
-          "mode": "Ranked Solo/Duo",
-          "championName": "Caitlyn",
-          "role": "Bottom",
-          "win": false,
-          "kills": 3,
-          "deaths": 5,
-          "assists": 0,
-          "kda": 0.6,
-          "csPerMin": 8.8,
-          "killParticipation": 25,
-          "damagePerMin": 706,
-          "visionScore": 15,
-          "durationSeconds": 1543,
-          "playedAt": "2026-12-27T03:49:50.640Z",
-          "rating": 5.1,
-          "grade": "C",
-          "remake": false,
-          "reason": "Lost with a rough KDA (3/5/0) and middling kill involvement (25% of team kills). The standout was excellent farm, though a rough KDA held the grade back.",
-          "tips": [
-            "Look for safer trades and disengage from fights you're likely to lose before they happen, rather than after."
           ]
         }
       ]
