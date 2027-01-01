@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T18:32:45.696Z",
+  "fetchedAt": "2027-01-01T00:10:12.196Z",
   "accounts": [
     {
       "docId": "dj-foehammer",
@@ -90,6 +90,31 @@
       "tagLine": "NA1",
       "matches": [
         {
+          "matchId": "NA1_5709286200",
+          "queueId": 420,
+          "mode": "Ranked Solo/Duo",
+          "championName": "Rumble",
+          "role": "Top",
+          "win": false,
+          "kills": 2,
+          "deaths": 6,
+          "assists": 7,
+          "kda": 1.5,
+          "csPerMin": 6.8,
+          "killParticipation": 41,
+          "damagePerMin": 716,
+          "visionScore": 16,
+          "durationSeconds": 1841,
+          "playedAt": "2026-12-31T23:20:53.012Z",
+          "rating": 5.7,
+          "grade": "B",
+          "remake": false,
+          "reason": "Lost with an even KDA (2/6/7) and middling kill involvement (41% of team kills).",
+          "tips": [
+            "Strong all-around performance — keep playing like this."
+          ]
+        },
+        {
           "matchId": "NA1_5707987081",
           "queueId": 420,
           "mode": "Ranked Solo/Duo",
@@ -135,31 +160,6 @@
           "grade": "A",
           "remake": false,
           "reason": "Lost with a solid KDA (3/3/6) and solid kill involvement (64% of team kills). Elite damage output carried the grade.",
-          "tips": [
-            "Strong all-around performance — keep playing like this."
-          ]
-        },
-        {
-          "matchId": "NA1_5707606991",
-          "queueId": 400,
-          "mode": "Normal Draft",
-          "championName": "Nasus",
-          "role": "Top",
-          "win": true,
-          "kills": 11,
-          "deaths": 3,
-          "assists": 5,
-          "kda": 5.33,
-          "csPerMin": 8.9,
-          "killParticipation": 48,
-          "damagePerMin": 1146,
-          "visionScore": 22,
-          "durationSeconds": 1573,
-          "playedAt": "2026-12-29T04:43:49.674Z",
-          "rating": 10,
-          "grade": "S",
-          "remake": false,
-          "reason": "Won with an excellent KDA (11/3/5) and solid kill involvement (48% of team kills). An excellent KDA carried the grade.",
           "tips": [
             "Strong all-around performance — keep playing like this."
           ]
