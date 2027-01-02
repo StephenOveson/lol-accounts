@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T22:38:04.527Z",
+  "fetchedAt": "2027-01-02T03:13:44.916Z",
   "accounts": [
     {
       "docId": "dj-foehammer",
@@ -90,6 +90,56 @@
       "tagLine": "NA1",
       "matches": [
         {
+          "matchId": "NA1_5710002043",
+          "queueId": 420,
+          "mode": "Ranked Solo/Duo",
+          "championName": "Darius",
+          "role": "Top",
+          "win": true,
+          "kills": 9,
+          "deaths": 5,
+          "assists": 5,
+          "kda": 2.8,
+          "csPerMin": 6.6,
+          "killParticipation": 36,
+          "damagePerMin": 503,
+          "visionScore": 28,
+          "durationSeconds": 2124,
+          "playedAt": "2027-01-02T02:33:14.948Z",
+          "rating": 10,
+          "grade": "S",
+          "remake": false,
+          "reason": "Won with an even KDA (9/5/5) and middling kill involvement (36% of team kills).",
+          "tips": [
+            "Strong all-around performance — keep playing like this."
+          ]
+        },
+        {
+          "matchId": "NA1_5709981277",
+          "queueId": 400,
+          "mode": "Normal Draft",
+          "championName": "Camille",
+          "role": "Top",
+          "win": true,
+          "kills": 5,
+          "deaths": 2,
+          "assists": 6,
+          "kda": 5.5,
+          "csPerMin": 8.5,
+          "killParticipation": 55,
+          "damagePerMin": 670,
+          "visionScore": 17,
+          "durationSeconds": 1002,
+          "playedAt": "2027-01-02T01:53:58.065Z",
+          "rating": 10,
+          "grade": "S",
+          "remake": false,
+          "reason": "Won with an excellent KDA (5/2/6) and solid kill involvement (55% of team kills). An excellent KDA carried the grade.",
+          "tips": [
+            "Strong all-around performance — keep playing like this."
+          ]
+        },
+        {
           "matchId": "NA1_5709286200",
           "queueId": 420,
           "mode": "Ranked Solo/Duo",
@@ -110,56 +160,6 @@
           "grade": "B",
           "remake": false,
           "reason": "Lost with an even KDA (2/6/7) and middling kill involvement (41% of team kills).",
-          "tips": [
-            "Strong all-around performance — keep playing like this."
-          ]
-        },
-        {
-          "matchId": "NA1_5707987081",
-          "queueId": 420,
-          "mode": "Ranked Solo/Duo",
-          "championName": "Malphite",
-          "role": "Top",
-          "win": false,
-          "kills": 8,
-          "deaths": 8,
-          "assists": 9,
-          "kda": 2.13,
-          "csPerMin": 5.6,
-          "killParticipation": 49,
-          "damagePerMin": 866,
-          "visionScore": 28,
-          "durationSeconds": 2031,
-          "playedAt": "2026-12-29T22:48:19.346Z",
-          "rating": 6.5,
-          "grade": "B",
-          "remake": false,
-          "reason": "Lost with an even KDA (8/8/9) and solid kill involvement (49% of team kills). Elite damage output carried the grade.",
-          "tips": [
-            "Strong all-around performance — keep playing like this."
-          ]
-        },
-        {
-          "matchId": "NA1_5707910595",
-          "queueId": 420,
-          "mode": "Ranked Solo/Duo",
-          "championName": "Ziggs",
-          "role": "Bottom",
-          "win": false,
-          "kills": 3,
-          "deaths": 3,
-          "assists": 6,
-          "kda": 3,
-          "csPerMin": 8.9,
-          "killParticipation": 64,
-          "damagePerMin": 824,
-          "visionScore": 16,
-          "durationSeconds": 1378,
-          "playedAt": "2026-12-29T20:13:20.669Z",
-          "rating": 7.8,
-          "grade": "A",
-          "remake": false,
-          "reason": "Lost with a solid KDA (3/3/6) and solid kill involvement (64% of team kills). Elite damage output carried the grade.",
           "tips": [
             "Strong all-around performance — keep playing like this."
           ]
